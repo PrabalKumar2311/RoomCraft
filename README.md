@@ -1,7 +1,12 @@
 <div>
   <h3 align="left">RoomCraft | AI-powered Architectural Visualization App</h3>
-
 </div>
+
+<div>
+  <h3 align="left">Demo link</h3>
+  <a href= "room-craft-ivory.vercel.app">View Project live</a>
+</div>
+
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
